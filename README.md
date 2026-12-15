@@ -6,6 +6,13 @@
 
 A one-line joke about deploying on a Friday, written by a small Python program as a single line of at most 140 characters: prod was renamed "staging_final_REALLY", so every outage is technically a staging incident.
 
+## Why this line
+
+Everyone warns against Friday deploys, so the joke dodges the usual
+weekend-on-call angle: the deploy already happened, and the only
+defence left is paperwork. Rename the environment, reclassify the
+outage, and technically nothing in production ever broke.
+
 ## Run it
 
 ```sh
